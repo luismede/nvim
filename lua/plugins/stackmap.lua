@@ -1,0 +1,3 @@
+return {
+  "luismede/stackmap.nvim",
+}
